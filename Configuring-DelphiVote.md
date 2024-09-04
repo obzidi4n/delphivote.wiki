@@ -7,7 +7,7 @@ DelphiVote uses several configuration files:
 4. `reward_triggers.yml`: Conditions for when rewards should be given
 5. `lang/messages-xx.yml`: Customizable messages in different languages
 
-## Configuration Quickstart:
+## Configuration Quickstart
 Copy over these example configurations to the main folder for a quickstart, and customize them however you'd like!
 
 - examples/reward_items.yml
