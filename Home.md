@@ -30,7 +30,7 @@ So why settle for a plain old voting plugin when you can have a vote party with 
 
 * Visit the [Wiki](https://github.com/obzidi4n/delphivote/wiki) for complete documentation and reward recipes.
 * For live support, visit our [Discord](https://discord.gg/2BbV34jUDT) or open an issue on [GitHub](https://github.com/obzidi4n/delphivote).
-* Try it out first on Delphicraft - playdelphi.com
+* Try it out first on Delphicraft - [playdelphi.com](https://playdelphi.com)
 
 ### Installation
 
