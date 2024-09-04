@@ -58,26 +58,4 @@ channel: "nuvotifier:votes"
 - [NuVotifier Wiki](https://github.com/NuVotifier/NuVotifier/wiki)
 - [DelphiVote Configuration Guide](#configuration) (link to your configuration section)
 
-Remember to keep your NuVotifier and DelphiVote plugins updated for the best compatibility and security.
-
-
-# DelphiVote Configuration
-
-DelphiVote uses several configuration files:
-
-1. `config.yml`: Main plugin settings
-   - Database configuration
-   - Language selection
-   - Reward expiration time
-
-2. `sites.yml`: Voting site configurations
-   - List of voting sites with names and URLs
-
-3. `reward_items.yml`: Define reward items and packages
-   - Individual items or groups of items to be given as rewards
-
-4. `reward_triggers.yml`: Set up reward triggers and thresholds
-   - Conditions for when rewards should be given
-
-5. `lang/messages-xx.yml`: Language files
-   - Customizable messages in different languages
+Remember to keep your NuVotifier plugin updated for the best compatibility and security.
