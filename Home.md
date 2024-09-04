@@ -24,7 +24,7 @@ So why settle for a plain old voting plugin when you can have a vote party with 
 * [NuVotifier](https://github.com/NuVotifier/NuVotifier)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) (optional, for custom head rewards)
 
-### Installation:
+### Installation
 
 1. Install and configure NuVotifier on your server (or proxy).
 2. Stop the server and place the DelphiVote.jar file in the server's plugins folder.
