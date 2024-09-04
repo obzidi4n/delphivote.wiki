@@ -1,5 +1,3 @@
-# NuVotifier Configuration
-
 NuVotifier is a essential dependency for DelphiVote, as it handles the incoming vote notifications from various voting sites. Here's how to set up NuVotifier to work seamlessly with DelphiVote:
 
 ## Installation
