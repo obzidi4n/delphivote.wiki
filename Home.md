@@ -1,5 +1,7 @@
 # DelphiVote 
 
+![DelphiVote](https://i.imgur.com/mUOlgV4.png)
+
 Tired of boring vote rewards? Say hello to DelphiVote, the ultimate vote listening and reward management plugin for Minecraft that'll make your players actually excited to vote!
 
 With DelphiVote, you're the boss of your server's voting strategy. Want to give out diamond pickaxes for every 5th vote? Done. How about a server-wide celebration when you hit 1000 total votes? Easy peasy. You can even set up randomized reward packages to keep things spicy! Our super flexible config lets you create any combo of items, commands, and messages you can dream up.
@@ -23,6 +25,12 @@ So why settle for a plain old voting plugin when you can have a vote party with 
 * Spigot/Paper 1.20+
 * [NuVotifier](https://github.com/NuVotifier/NuVotifier)
 * [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) (optional, for custom head rewards)
+
+### Support
+
+* Visit the [Wiki](https://github.com/obzidi4n/delphivote/wiki) for complete documentation and reward recipes.
+* For live support, visit our [Discord](https://discord.gg/2BbV34jUDT) or open an issue on [GitHub](https://github.com/obzidi4n/delphivote).
+* Try it out first on Delphicraft - playdelphi.com
 
 ### Installation
 
@@ -63,8 +71,3 @@ Copy over these example configurations to the main folder for a quickstart, and 
 * /vote reload: Reload plugin configuration (admin only)
 * /vote give vote <player>: Give a player vote (admin only)
 * /vote give reward <player>: Give a vote reward (admin only)
-
-### Support
-
-* Visit the [Wiki](https://github.com/obzidi4n/delphivote/wiki/DelphiVote) for complete documentation and reward recipes.
-* For live support, visit our [Discord](https://discord.gg/2BbV34jUDT) or open an issue on [GitHub](https://github.com/obzidi4n/delphivote).
