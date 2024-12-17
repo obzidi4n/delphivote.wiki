@@ -106,7 +106,7 @@ Assign these permission nodes to your players and mods/admins as needed:
 * delphivote.player (Access to basic voting commands)
 * delphivote.admin (Access to all admin commands)
 
-### Configuration Files
+### DelphiVote Configuration Files
 Adjust these configs to set up your database, voting sites, voting triggers/rewards, and to customize all messaging!
 
 * config.yml: Database, language and reward expiration settings
